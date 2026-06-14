@@ -1,0 +1,42 @@
+.resume-section {
+  padding: 6.25rem 1.5rem;
+  background: #0d0d18;
+}
+
+.resume-card {
+  background: #0d0d18;
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  text-align: center;
+}
+
+.resume-download-card {
+  background: #12121e;
+  border: 1px solid #1e1e3a;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.resume-icon-wrapper {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 1.5rem;
+  background: rgba(99, 102, 241, 0.12);
+  display: grid;
+  place-items: center;
+  margin: 0 auto;
+  color: #6366f1;
+  font-size: 2rem;
+}
+
+.resume-download-card h3 {
+  color: #f8fafc;
+  margin-bottom: 0.35rem;
+}
+
+.resume-download-card p {
+  color: #64748b;
+}

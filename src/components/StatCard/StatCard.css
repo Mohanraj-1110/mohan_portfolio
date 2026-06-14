@@ -1,0 +1,29 @@
+.stat-card {
+  background: #12121e;
+  border: 1px solid #1e1e3a;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.stat-card-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+}
+
+.stat-card-value {
+  color: #f8fafc;
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.stat-card-label {
+  color: #64748b;
+  font-size: 0.85rem;
+}

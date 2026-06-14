@@ -1,0 +1,39 @@
+.projects-section {
+  padding: 6.25rem 1.5rem;
+}
+
+.projects-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.project-filter-group {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 2rem 0 3rem;
+}
+
+.project-filter {
+  border: 1.5px solid #1e1e3a;
+  background: transparent;
+  color: #64748b;
+  padding: 0.65rem 1.05rem;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 600;
+}
+
+.project-filter.active {
+  border-color: #6366f1;
+  color: #a5b4fc;
+  background: rgba(99, 102, 241, 0.12);
+}
+
+.projects-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}

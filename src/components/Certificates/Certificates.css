@@ -1,0 +1,46 @@
+.certificates-section {
+  padding: 6.25rem 1.5rem;
+}
+
+.certificates-grid {
+  display: grid;
+  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  margin-top: 3rem;
+}
+
+.certificate-card {
+  background: #0d0d18;
+  border: 1px solid #1e1e3a;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.certificate-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.9rem;
+  background: rgba(99, 102, 241, 0.12);
+  display: grid;
+  place-items: center;
+  color: #a78bfa;
+  font-size: 1.4rem;
+}
+
+.certificate-card h3 {
+  color: #f8fafc;
+  margin-bottom: 0.35rem;
+}
+
+.certificate-card p {
+  color: #64748b;
+  margin-bottom: 0.5rem;
+}
+
+.certificate-card span {
+  color: #6366f1;
+  font-size: 0.85rem;
+}

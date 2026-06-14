@@ -1,0 +1,53 @@
+.education-section {
+  padding: 6.25rem 1.5rem;
+  background: #0d0d18;
+}
+
+.timeline {
+  position: relative;
+  padding-left: 2rem;
+  border-left: 2px solid rgba(99, 102, 241, 0.25);
+  display: grid;
+  gap: 1.5rem;
+}
+
+.timeline-card {
+  background: #12121e;
+  border: 1px solid #1e1e3a;
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+}
+
+.timeline-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 0.75rem;
+}
+
+.timeline-meta h3 {
+  color: #f8fafc;
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.timeline-meta span {
+  color: #6366f1;
+  font-size: 0.85rem;
+}
+
+.timeline-card p {
+  color: #94a3b8;
+  margin-bottom: 1rem;
+}
+
+.timeline-tag {
+  display: inline-flex;
+  color: #10b981;
+  background: rgba(16, 185, 129, 0.12);
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}

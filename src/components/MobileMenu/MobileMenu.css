@@ -1,0 +1,45 @@
+.mobile-menu {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 15, 0.98);
+  z-index: 150;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem 1.5rem;
+}
+
+.mobile-menu-close {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  border: none;
+  background: transparent;
+  color: #a5b4fc;
+  font-size: 1.75rem;
+  cursor: pointer;
+}
+
+.mobile-menu-items {
+  display: grid;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 320px;
+}
+
+.mobile-menu-link {
+  width: 100%;
+  background: transparent;
+  color: #94a3b8;
+  border: none;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+}
+
+.mobile-menu-link.active {
+  color: #a5b4fc;
+}

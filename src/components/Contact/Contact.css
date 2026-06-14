@@ -1,0 +1,95 @@
+.contact-section {
+  padding: 6.25rem 1.5rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.contact-list {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.contact-item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.contact-icon {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 1rem;
+  background: rgba(99, 102, 241, 0.12);
+  display: grid;
+  place-items: center;
+  color: #6366f1;
+  font-size: 1.2rem;
+}
+
+.contact-item span {
+  display: block;
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.contact-item strong {
+  color: #e2e8f0;
+}
+
+.contact-form-card {
+  background: #0d0d18;
+  border: 1px solid #1e1e3a;
+  border-radius: 1.5rem;
+  padding: 2.25rem;
+}
+
+.message-sent-state {
+  display: grid;
+  gap: 1rem;
+  place-items: center;
+  text-align: center;
+}
+
+.message-sent-state i {
+  font-size: 3rem;
+  color: #10b981;
+}
+
+.message-sent-state h3 {
+  color: #f8fafc;
+}
+
+.message-sent-state p {
+  color: #94a3b8;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-fields-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.submit-button {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-fields-grid {
+    grid-template-columns: 1fr;
+  }
+}
